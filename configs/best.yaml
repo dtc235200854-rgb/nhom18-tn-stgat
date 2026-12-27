@@ -1,0 +1,6 @@
+# Proposed settings; demo script currently uses hardcoded values
+seed: 42
+hidden_dim: 32
+window: 4
+learning_rate: 0.003
+epochs: 15
